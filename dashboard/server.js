@@ -7,7 +7,7 @@ const path = require('path');
 MQTT_PORT = 8883
 MQTT_BROKER = "157cc16c2b0443d0931cfacc745a094f.s1.eu.hivemq.cloud"
 MQTT_USER = "SHH"
-MQTT_PASSWORD = "grp16_shh"
+MQTT_PASSWORD = "xxx"
 
 const mqttOptions = {
     port: 8883,
